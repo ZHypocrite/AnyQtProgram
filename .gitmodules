@@ -1,0 +1,3 @@
+[submodule "qml-Project/cwidget-list"]
+	path = qml-Project/cwidget-list
+	url = git@github.com:ZHypocrite/cwidget-list.git
